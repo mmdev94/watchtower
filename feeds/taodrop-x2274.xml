@@ -4,8 +4,15 @@
   <title>Watchtower: TaoDrop</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/taodrop-x2274.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/site/taodrop-x2274"/>
-  <updated>2026-12-02T07:34:14.437Z</updated>
+  <updated>2026-12-02T07:49:45.788Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:taodrop-x2274:up:2026-12-02T07:34:14.437Z</id>
+    <title>TaoDrop is back up after 16 min</title>
+    <updated>2026-12-02T07:49:45.788Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taodrop-x2274"/>
+    <summary>Down since 2026-12-02T07:34:14.437Z (3 failed checks).</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:taodrop-x2274:down:2026-12-02T07:34:14.437Z</id>
     <title>TaoDrop is down: HTTP 503 (service unavailable)</title>
