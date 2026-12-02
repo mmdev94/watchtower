@@ -4,8 +4,15 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T06:16:38.933Z</updated>
+  <updated>2026-12-02T06:37:13.954Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:taoradar-c3561:down:2026-12-02T06:37:13.954Z</id>
+    <title>TaoRadar is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T06:37:13.954Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taoradar-c3561"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:taoradar-c3561:up:2026-12-02T06:06:19.098Z</id>
     <title>TaoRadar is back up after 10 min</title>
@@ -697,13 +704,6 @@
     <title>NEXUS24 is down: HTTP 503 (service unavailable)</title>
     <updated>2026-12-02T03:15:39.423Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/nexus24-a9829"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:deploy-doctor-d1556:down:2026-12-02T03:15:39.423Z</id>
-    <title>Deploy Doctor is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-02T03:15:39.423Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/deploy-doctor-d1556"/>
     <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
   </entry>
 </feed>
