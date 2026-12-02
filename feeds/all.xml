@@ -4,8 +4,15 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T19:25:14.161Z</updated>
+  <updated>2026-12-02T19:30:41.989Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:watchtower-p1988:down:2026-12-02T19:30:41.989Z</id>
+    <title>Watchtower is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T19:30:41.989Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/watchtower-p1988"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:network:up:2026-12-02T19:20:06.090Z</id>
     <title>ms.computer outage over after 5 min</title>
@@ -697,13 +704,6 @@
     <title>Ms Test is down: HTTP 503 (service unavailable)</title>
     <updated>2026-12-02T18:58:46.232Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/ms-test-c6339"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:shipyard-h0413:down:2026-12-02T18:58:46.232Z</id>
-    <title>Shipyard is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-02T18:58:46.232Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/shipyard-h0413"/>
     <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
   </entry>
 </feed>
