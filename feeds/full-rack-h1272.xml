@@ -4,8 +4,15 @@
   <title>Watchtower: Full Rack</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/full-rack-h1272.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/site/full-rack-h1272"/>
-  <updated>2026-12-02T08:21:02.138Z</updated>
+  <updated>2026-12-02T09:07:30.258Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:full-rack-h1272:down:2026-12-02T09:07:30.258Z</id>
+    <title>Full Rack is down: No answer within 15 s</title>
+    <updated>2026-12-02T09:07:30.258Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/full-rack-h1272"/>
+    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:full-rack-h1272:up:2026-12-02T08:15:41.305Z</id>
     <title>Full Rack is back up after 5 min</title>
