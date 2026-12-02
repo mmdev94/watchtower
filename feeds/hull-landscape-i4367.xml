@@ -4,8 +4,15 @@
   <title>Watchtower: Hull Custom Landscape</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/hull-landscape-i4367.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/site/hull-landscape-i4367"/>
-  <updated>2026-12-02T03:15:39.423Z</updated>
+  <updated>2026-12-02T03:25:54.906Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:hull-landscape-i4367:up:2026-12-02T03:15:39.423Z</id>
+    <title>Hull Custom Landscape is back up after 10 min</title>
+    <updated>2026-12-02T03:25:54.906Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/hull-landscape-i4367"/>
+    <summary>Down since 2026-12-02T03:15:39.423Z (2 failed checks).</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:hull-landscape-i4367:down:2026-12-02T03:15:39.423Z</id>
     <title>Hull Custom Landscape is down: HTTP 503 (service unavailable)</title>
