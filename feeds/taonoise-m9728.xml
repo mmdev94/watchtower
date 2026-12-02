@@ -4,8 +4,15 @@
   <title>Watchtower: TaoNoise</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/taonoise-m9728.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/site/taonoise-m9728"/>
-  <updated>2026-12-02T12:19:11.080Z</updated>
+  <updated>2026-12-02T12:29:28.348Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:taonoise-m9728:down:2026-12-02T12:29:28.348Z</id>
+    <title>TaoNoise is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T12:29:28.348Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taonoise-m9728"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:taonoise-m9728:up:2026-12-02T12:08:42.327Z</id>
     <title>TaoNoise is back up after 10 min</title>
