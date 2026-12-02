@@ -4,8 +4,15 @@
   <title>Watchtower: Web Rewind</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/web-rewind-v0341.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/site/web-rewind-v0341"/>
-  <updated>2026-12-02T18:48:20.565Z</updated>
+  <updated>2026-12-02T18:53:34.275Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:web-rewind-v0341:up:2026-12-02T18:48:20.565Z</id>
+    <title>Web Rewind is back up after 5 min</title>
+    <updated>2026-12-02T18:53:34.275Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/web-rewind-v0341"/>
+    <summary>Down since 2026-12-02T18:48:20.565Z (1 failed checks).</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:web-rewind-v0341:down:2026-12-02T18:48:20.565Z</id>
     <title>Web Rewind is down: No answer within 15 s</title>

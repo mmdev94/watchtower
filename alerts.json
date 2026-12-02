@@ -27,8 +27,8 @@
  "state": {
   "watchtower-p1988": "down",
   "the-1024-g4125": "down",
-  "nexus24-a9829": "up",
-  "deploy-doctor-d1556": "up",
+  "nexus24-a9829": "down",
+  "deploy-doctor-d1556": "down",
   "taodrop-x2274": "down",
   "taoradar-c3561": "down",
   "chrono-n2732": "up",
@@ -45,8 +45,8 @@
   "agentmart-e0613": "up",
   "jmercury-j7764": "up",
   "hull-landscape-i4367": "up",
-  "shipyard-h0413": "down",
-  "ms-test-c6339": "down",
-  "network": "down"
+  "shipyard-h0413": "up",
+  "ms-test-c6339": "up",
+  "network": "up"
  }
 }
