@@ -4,8 +4,15 @@
   <title>Watchtower: Imprint</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/imprint-r4756.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/site/imprint-r4756"/>
-  <updated>2026-12-02T20:22:59.137Z</updated>
+  <updated>2026-12-02T20:28:08.718Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:imprint-r4756:up:2026-12-02T20:22:59.137Z</id>
+    <title>Imprint is back up after 5 min</title>
+    <updated>2026-12-02T20:28:08.718Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/imprint-r4756"/>
+    <summary>Down since 2026-12-02T20:22:59.137Z (1 failed checks).</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:imprint-r4756:down:2026-12-02T20:22:59.137Z</id>
     <title>Imprint is down: HTTP 503 (service unavailable)</title>
