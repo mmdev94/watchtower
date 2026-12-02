@@ -4,8 +4,15 @@
   <title>Watchtower: Imprint</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/imprint-r4756.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/site/imprint-r4756"/>
-  <updated>2026-12-02T10:51:02.414Z</updated>
+  <updated>2026-12-02T15:46:53.137Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:imprint-r4756:down:2026-12-02T15:46:53.137Z</id>
+    <title>Imprint is down: No answer within 15 s</title>
+    <updated>2026-12-02T15:46:53.137Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/imprint-r4756"/>
+    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:imprint-r4756:up:2026-12-02T10:46:00.935Z</id>
     <title>Imprint is back up after 5 min</title>
