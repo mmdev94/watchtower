@@ -4,8 +4,15 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T11:27:18.010Z</updated>
+  <updated>2026-12-02T11:42:47.620Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:taoradar-c3561:up:2026-12-02T11:16:58.349Z</id>
+    <title>TaoRadar is back up after 26 min</title>
+    <updated>2026-12-02T11:42:47.620Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taoradar-c3561"/>
+    <summary>Down since 2026-12-02T11:16:58.349Z (5 failed checks).</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:taonoise-m9728:up:2026-12-02T11:22:07.965Z</id>
     <title>TaoNoise is back up after 5 min</title>
@@ -697,13 +704,6 @@
     <title>J Mercury is down: No answer within 15 s</title>
     <updated>2026-12-02T10:09:32.533Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:hull-landscape-i4367:down:2026-12-02T10:09:32.533Z</id>
-    <title>Hull Custom Landscape is down: No answer within 15 s</title>
-    <updated>2026-12-02T10:09:32.533Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/hull-landscape-i4367"/>
     <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
   </entry>
 </feed>
