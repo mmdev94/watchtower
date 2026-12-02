@@ -4,8 +4,127 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T03:10:34.411Z</updated>
+  <updated>2026-12-02T03:15:39.423Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:network:down:2026-12-02T03:15:39.423Z</id>
+    <title>ms.computer outage: 16 of 22 sites down</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/"/>
+    <summary>Many sites failed in the same check, so the problem is likely ms.computer itself, not the sites.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:watchtower-p1988:down:2026-12-02T03:15:39.423Z</id>
+    <title>Watchtower is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/watchtower-p1988"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:the-1024-g4125:down:2026-12-02T03:15:39.423Z</id>
+    <title>The 1024 is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/the-1024-g4125"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:nexus24-a9829:down:2026-12-02T03:15:39.423Z</id>
+    <title>NEXUS24 is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/nexus24-a9829"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:deploy-doctor-d1556:down:2026-12-02T03:15:39.423Z</id>
+    <title>Deploy Doctor is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/deploy-doctor-d1556"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:taodrop-x2274:down:2026-12-02T03:15:39.423Z</id>
+    <title>TaoDrop is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taodrop-x2274"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:taoradar-c3561:down:2026-12-02T03:15:39.423Z</id>
+    <title>TaoRadar is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taoradar-c3561"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:chrono-n2732:down:2026-12-02T03:15:39.423Z</id>
+    <title>Chrono is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/chrono-n2732"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:calm-space-z5942:down:2026-12-02T03:15:39.423Z</id>
+    <title>Calm Space is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/calm-space-z5942"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:sn24-explained-x6656:down:2026-12-02T03:15:39.423Z</id>
+    <title>ms.computer, explained is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/sn24-explained-x6656"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:full-rack-h1272:down:2026-12-02T03:15:39.423Z</id>
+    <title>Full Rack is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/full-rack-h1272"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:one-line-b7794:down:2026-12-02T03:15:39.423Z</id>
+    <title>One Line is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/one-line-b7794"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:three-frames-z4449:down:2026-12-02T03:15:39.423Z</id>
+    <title>Three Frames is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/three-frames-z4449"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:taonoise-m9728:down:2026-12-02T03:15:39.423Z</id>
+    <title>TaoNoise is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taonoise-m9728"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:hull-landscape-i4367:down:2026-12-02T03:15:39.423Z</id>
+    <title>Hull Custom Landscape is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/hull-landscape-i4367"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:ms-test-c6339:down:2026-12-02T03:15:39.423Z</id>
+    <title>Ms Test is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/ms-test-c6339"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:shipyard-h0413:down:2026-12-02T03:15:39.423Z</id>
+    <title>Shipyard is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T03:15:39.423Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/shipyard-h0413"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:taoradar-c3561:up:2026-12-02T03:00:03.429Z</id>
     <title>TaoRadar is back up after 11 min</title>
@@ -586,124 +705,5 @@
     <updated>2026-12-01T10:15:46.533Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
     <summary>Down since 2026-12-01T10:10:37.546Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:down:2026-12-01T10:10:37.546Z</id>
-    <title>J Mercury is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-01T10:10:37.546Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:up:2026-12-01T09:34:19.790Z</id>
-    <title>J Mercury is back up after 26 min</title>
-    <updated>2026-12-01T10:00:13.006Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Down since 2026-12-01T09:34:19.790Z (5 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:down:2026-12-01T09:34:19.790Z</id>
-    <title>J Mercury is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-01T09:34:19.790Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:up:2026-12-01T09:18:48.712Z</id>
-    <title>J Mercury is back up after 5 min</title>
-    <updated>2026-12-01T09:23:59.170Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Down since 2026-12-01T09:18:48.712Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:down:2026-12-01T09:18:48.712Z</id>
-    <title>J Mercury is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-01T09:18:48.712Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:up:2026-12-01T08:53:02.305Z</id>
-    <title>J Mercury is back up after 15 min</title>
-    <updated>2026-12-01T09:08:32.002Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Down since 2026-12-01T08:53:02.305Z (3 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:down:2026-12-01T08:53:02.305Z</id>
-    <title>J Mercury is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-01T08:53:02.305Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:up:2026-12-01T08:27:07.594Z</id>
-    <title>J Mercury is back up after 5 min</title>
-    <updated>2026-12-01T08:32:20.537Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Down since 2026-12-01T08:27:07.594Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:down:2026-12-01T08:27:07.594Z</id>
-    <title>J Mercury is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-01T08:27:07.594Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:up:2026-12-01T08:01:15.993Z</id>
-    <title>J Mercury is back up after 21 min</title>
-    <updated>2026-12-01T08:21:55.804Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Down since 2026-12-01T08:01:15.993Z (4 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:down:2026-12-01T08:01:15.993Z</id>
-    <title>J Mercury is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-01T08:01:15.993Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:up:2026-12-01T07:45:43.333Z</id>
-    <title>J Mercury is back up after 5 min</title>
-    <updated>2026-12-01T07:50:50.421Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Down since 2026-12-01T07:45:43.333Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:down:2026-12-01T07:45:43.333Z</id>
-    <title>J Mercury is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-01T07:45:43.333Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:up:2026-12-01T07:35:24.578Z</id>
-    <title>J Mercury is back up after 5 min</title>
-    <updated>2026-12-01T07:40:37.351Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Down since 2026-12-01T07:35:24.578Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:down:2026-12-01T07:35:24.578Z</id>
-    <title>J Mercury is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-01T07:35:24.578Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:up:2026-12-01T07:25:04.312Z</id>
-    <title>J Mercury is back up after 5 min</title>
-    <updated>2026-12-01T07:30:14.591Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Down since 2026-12-01T07:25:04.312Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:down:2026-12-01T07:25:04.312Z</id>
-    <title>J Mercury is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-01T07:25:04.312Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
   </entry>
 </feed>
