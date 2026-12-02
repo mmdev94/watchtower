@@ -4,8 +4,22 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T13:36:52.096Z</updated>
+  <updated>2026-12-02T13:42:01.854Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:the-1024-g4125:down:2026-12-02T13:42:01.854Z</id>
+    <title>The 1024 is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T13:42:01.854Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/the-1024-g4125"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:shipyard-h0413:down:2026-12-02T13:42:01.854Z</id>
+    <title>Shipyard is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T13:42:01.854Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/shipyard-h0413"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:watchtower-p1988:up:2026-12-02T13:31:50.328Z</id>
     <title>Watchtower is back up after 5 min</title>
@@ -690,20 +704,6 @@
     <title>Calm Space is back up after 5 min</title>
     <updated>2026-12-02T10:51:02.414Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/calm-space-z5942"/>
-    <summary>Down since 2026-12-02T10:46:00.935Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:sn24-explained-x6656:up:2026-12-02T10:46:00.935Z</id>
-    <title>ms.computer, explained is back up after 5 min</title>
-    <updated>2026-12-02T10:51:02.414Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/sn24-explained-x6656"/>
-    <summary>Down since 2026-12-02T10:46:00.935Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:full-rack-h1272:up:2026-12-02T10:46:00.935Z</id>
-    <title>Full Rack is back up after 5 min</title>
-    <updated>2026-12-02T10:51:02.414Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/full-rack-h1272"/>
     <summary>Down since 2026-12-02T10:46:00.935Z (1 failed checks).</summary>
   </entry>
 </feed>
