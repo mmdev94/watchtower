@@ -4,8 +4,15 @@
   <title>Watchtower: Watchtower</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/watchtower-p1988.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/site/watchtower-p1988"/>
-  <updated>2026-12-02T15:20:57.720Z</updated>
+  <updated>2026-12-02T15:26:08.566Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:watchtower-p1988:up:2026-12-02T15:20:57.720Z</id>
+    <title>Watchtower is back up after 5 min</title>
+    <updated>2026-12-02T15:26:08.566Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/watchtower-p1988"/>
+    <summary>Down since 2026-12-02T15:20:57.720Z (1 failed checks).</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:watchtower-p1988:down:2026-12-02T15:20:57.720Z</id>
     <title>Watchtower is down: HTTP 503 (service unavailable)</title>
