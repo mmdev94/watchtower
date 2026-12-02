@@ -4,8 +4,113 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T18:53:34.275Z</updated>
+  <updated>2026-12-02T18:58:46.232Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:network:down:2026-12-02T18:58:46.232Z</id>
+    <title>ms.computer outage: 21 of 22 sites down</title>
+    <updated>2026-12-02T18:58:46.232Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/"/>
+    <summary>Many sites failed in the same check, so the problem is likely ms.computer itself, not the sites.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:chrono-n2732:down:2026-12-02T18:58:46.232Z</id>
+    <title>Chrono is down: HTTP 502 (bad gateway)</title>
+    <updated>2026-12-02T18:58:46.232Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/chrono-n2732"/>
+    <summary>Watchtower’s check got HTTP 502 (bad gateway), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:calm-space-z5942:down:2026-12-02T18:58:46.232Z</id>
+    <title>Calm Space is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T18:58:46.232Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/calm-space-z5942"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:sn24-explained-x6656:down:2026-12-02T18:58:46.232Z</id>
+    <title>ms.computer, explained is down: No answer within 15 s</title>
+    <updated>2026-12-02T18:58:46.232Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/sn24-explained-x6656"/>
+    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:full-rack-h1272:down:2026-12-02T18:58:46.232Z</id>
+    <title>Full Rack is down: HTTP 502 (bad gateway)</title>
+    <updated>2026-12-02T18:58:46.232Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/full-rack-h1272"/>
+    <summary>Watchtower’s check got HTTP 502 (bad gateway), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:slime-atlas-f8729:down:2026-12-02T18:58:46.232Z</id>
+    <title>Slime Dispatch is down: HTTP 502 (bad gateway)</title>
+    <updated>2026-12-02T18:58:46.232Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/slime-atlas-f8729"/>
+    <summary>Watchtower’s check got HTTP 502 (bad gateway), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:one-line-b7794:down:2026-12-02T18:58:46.232Z</id>
+    <title>One Line is down: HTTP 502 (bad gateway)</title>
+    <updated>2026-12-02T18:58:46.232Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/one-line-b7794"/>
+    <summary>Watchtower’s check got HTTP 502 (bad gateway), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:imprint-r4756:down:2026-12-02T18:58:46.232Z</id>
+    <title>Imprint is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T18:58:46.232Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/imprint-r4756"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:letter-to-the-future-y2765:down:2026-12-02T18:58:46.232Z</id>
+    <title>Letter to the Future is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T18:58:46.232Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/letter-to-the-future-y2765"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:three-frames-z4449:down:2026-12-02T18:58:46.232Z</id>
+    <title>Three Frames is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T18:58:46.232Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/three-frames-z4449"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:agentmart-e0613:down:2026-12-02T18:58:46.232Z</id>
+    <title>AgentMart is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T18:58:46.232Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/agentmart-e0613"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:jmercury-j7764:down:2026-12-02T18:58:46.232Z</id>
+    <title>J Mercury is down: No answer within 15 s</title>
+    <updated>2026-12-02T18:58:46.232Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
+    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:hull-landscape-i4367:down:2026-12-02T18:58:46.232Z</id>
+    <title>Hull Custom Landscape is down: No answer within 15 s</title>
+    <updated>2026-12-02T18:58:46.232Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/hull-landscape-i4367"/>
+    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:ms-test-c6339:down:2026-12-02T18:58:46.232Z</id>
+    <title>Ms Test is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T18:58:46.232Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/ms-test-c6339"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:shipyard-h0413:down:2026-12-02T18:58:46.232Z</id>
+    <title>Shipyard is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T18:58:46.232Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/shipyard-h0413"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:network:up:2026-12-02T18:48:20.565Z</id>
     <title>ms.computer outage over after 5 min</title>
@@ -600,110 +705,5 @@
     <updated>2026-12-02T17:09:56.704Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/full-rack-h1272"/>
     <summary>Down since 2026-12-02T17:04:36.123Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:slime-atlas-f8729:up:2026-12-02T17:04:36.123Z</id>
-    <title>Slime Dispatch is back up after 5 min</title>
-    <updated>2026-12-02T17:09:56.704Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/slime-atlas-f8729"/>
-    <summary>Down since 2026-12-02T17:04:36.123Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:one-line-b7794:up:2026-12-02T17:04:36.123Z</id>
-    <title>One Line is back up after 5 min</title>
-    <updated>2026-12-02T17:09:56.704Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/one-line-b7794"/>
-    <summary>Down since 2026-12-02T17:04:36.123Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:letter-to-the-future-y2765:up:2026-12-02T17:04:36.123Z</id>
-    <title>Letter to the Future is back up after 5 min</title>
-    <updated>2026-12-02T17:09:56.704Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/letter-to-the-future-y2765"/>
-    <summary>Down since 2026-12-02T17:04:36.123Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:up:2026-12-02T17:04:36.123Z</id>
-    <title>J Mercury is back up after 5 min</title>
-    <updated>2026-12-02T17:09:56.704Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Down since 2026-12-02T17:04:36.123Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:shipyard-h0413:up:2026-12-02T16:33:32.994Z</id>
-    <title>Shipyard is back up after 36 min</title>
-    <updated>2026-12-02T17:09:56.704Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/shipyard-h0413"/>
-    <summary>Down since 2026-12-02T16:33:32.994Z (7 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:network:down:2026-12-02T17:04:36.123Z</id>
-    <title>ms.computer outage: 16 of 22 sites down</title>
-    <updated>2026-12-02T17:04:36.123Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/"/>
-    <summary>Many sites failed in the same check, so the problem is likely ms.computer itself, not the sites.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:nexus24-a9829:down:2026-12-02T17:04:36.123Z</id>
-    <title>NEXUS24 is down: No answer within 15 s</title>
-    <updated>2026-12-02T17:04:36.123Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/nexus24-a9829"/>
-    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:deploy-doctor-d1556:down:2026-12-02T17:04:36.123Z</id>
-    <title>Deploy Doctor is down: No answer within 15 s</title>
-    <updated>2026-12-02T17:04:36.123Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/deploy-doctor-d1556"/>
-    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:calm-space-z5942:down:2026-12-02T17:04:36.123Z</id>
-    <title>Calm Space is down: No answer within 15 s</title>
-    <updated>2026-12-02T17:04:36.123Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/calm-space-z5942"/>
-    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:sn24-explained-x6656:down:2026-12-02T17:04:36.123Z</id>
-    <title>ms.computer, explained is down: No answer within 15 s</title>
-    <updated>2026-12-02T17:04:36.123Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/sn24-explained-x6656"/>
-    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:full-rack-h1272:down:2026-12-02T17:04:36.123Z</id>
-    <title>Full Rack is down: No answer within 15 s</title>
-    <updated>2026-12-02T17:04:36.123Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/full-rack-h1272"/>
-    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:slime-atlas-f8729:down:2026-12-02T17:04:36.123Z</id>
-    <title>Slime Dispatch is down: No answer within 15 s</title>
-    <updated>2026-12-02T17:04:36.123Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/slime-atlas-f8729"/>
-    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:one-line-b7794:down:2026-12-02T17:04:36.123Z</id>
-    <title>One Line is down: No answer within 15 s</title>
-    <updated>2026-12-02T17:04:36.123Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/one-line-b7794"/>
-    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:letter-to-the-future-y2765:down:2026-12-02T17:04:36.123Z</id>
-    <title>Letter to the Future is down: No answer within 15 s</title>
-    <updated>2026-12-02T17:04:36.123Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/letter-to-the-future-y2765"/>
-    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:down:2026-12-02T17:04:36.123Z</id>
-    <title>J Mercury is down: No answer within 15 s</title>
-    <updated>2026-12-02T17:04:36.123Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
   </entry>
 </feed>
