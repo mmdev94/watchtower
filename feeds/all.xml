@@ -4,8 +4,22 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T19:56:42.009Z</updated>
+  <updated>2026-12-02T20:01:52.489Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:watchtower-p1988:down:2026-12-02T20:01:52.489Z</id>
+    <title>Watchtower is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T20:01:52.489Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/watchtower-p1988"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:taonoise-m9728:down:2026-12-02T20:01:52.489Z</id>
+    <title>TaoNoise is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T20:01:52.489Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taonoise-m9728"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:the-1024-g4125:up:2026-12-02T19:46:12.915Z</id>
     <title>The 1024 is back up after 10 min</title>
@@ -691,19 +705,5 @@
     <updated>2026-12-02T19:03:59.678Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/shipyard-h0413"/>
     <summary>Down since 2026-12-02T18:58:46.232Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:network:down:2026-12-02T18:58:46.232Z</id>
-    <title>ms.computer outage: 21 of 22 sites down</title>
-    <updated>2026-12-02T18:58:46.232Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/"/>
-    <summary>Many sites failed in the same check, so the problem is likely ms.computer itself, not the sites.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:chrono-n2732:down:2026-12-02T18:58:46.232Z</id>
-    <title>Chrono is down: HTTP 502 (bad gateway)</title>
-    <updated>2026-12-02T18:58:46.232Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/chrono-n2732"/>
-    <summary>Watchtower’s check got HTTP 502 (bad gateway), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
   </entry>
 </feed>
