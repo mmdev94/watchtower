@@ -4,8 +4,22 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T06:52:51.177Z</updated>
+  <updated>2026-12-02T06:57:59.394Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:taodrop-x2274:down:2026-12-02T06:57:59.394Z</id>
+    <title>TaoDrop is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T06:57:59.394Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taodrop-x2274"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:taoradar-c3561:down:2026-12-02T06:57:59.394Z</id>
+    <title>TaoRadar is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T06:57:59.394Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taoradar-c3561"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:taodrop-x2274:up:2026-12-02T06:42:30.896Z</id>
     <title>TaoDrop is back up after 10 min</title>
@@ -690,20 +704,6 @@
     <title>Three Frames is back up after 5 min</title>
     <updated>2026-12-02T03:20:45.118Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/three-frames-z4449"/>
-    <summary>Down since 2026-12-02T03:15:39.423Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:taonoise-m9728:up:2026-12-02T03:15:39.423Z</id>
-    <title>TaoNoise is back up after 5 min</title>
-    <updated>2026-12-02T03:20:45.118Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/taonoise-m9728"/>
-    <summary>Down since 2026-12-02T03:15:39.423Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:ms-test-c6339:up:2026-12-02T03:15:39.423Z</id>
-    <title>Ms Test is back up after 5 min</title>
-    <updated>2026-12-02T03:20:45.118Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/ms-test-c6339"/>
     <summary>Down since 2026-12-02T03:15:39.423Z (1 failed checks).</summary>
   </entry>
 </feed>
