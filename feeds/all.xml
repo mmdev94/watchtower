@@ -4,8 +4,15 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T04:59:11.930Z</updated>
+  <updated>2026-12-02T05:09:26.286Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:taodrop-x2274:up:2026-12-02T04:59:11.930Z</id>
+    <title>TaoDrop is back up after 10 min</title>
+    <updated>2026-12-02T05:09:26.286Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taodrop-x2274"/>
+    <summary>Down since 2026-12-02T04:59:11.930Z (2 failed checks).</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:taodrop-x2274:down:2026-12-02T04:59:11.930Z</id>
     <title>TaoDrop is down: HTTP 503 (service unavailable)</title>
@@ -698,12 +705,5 @@
     <updated>2026-12-02T03:15:39.423Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/shipyard-h0413"/>
     <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:taoradar-c3561:up:2026-12-02T03:00:03.429Z</id>
-    <title>TaoRadar is back up after 11 min</title>
-    <updated>2026-12-02T03:10:34.411Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/taoradar-c3561"/>
-    <summary>Down since 2026-12-02T03:00:03.429Z (2 failed checks).</summary>
   </entry>
 </feed>
