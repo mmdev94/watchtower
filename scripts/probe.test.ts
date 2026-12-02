@@ -102,3 +102,24 @@ test('the log line is readable', () => {
   assert.match(logLine(fake('https://a.ms.computer', true)), /^UP {3}a\.ms\.computer +200 +100 ms +replica +IAD/)
   assert.match(logLine(fake('https://a.ms.computer', true, { tries: 2, firstError: 'HTTP 502' })), /ok on 2nd try \(1st: HTTP 502\)/)
 })
+
+test('sites shared in the showcase: real ms.computer names only, the latest first, capped, and never fatal', async () => {
+  const { sharedSites, mergeSites } = await import('./probe.ts')
+  const entries = [
+    { c: 'sites', k: 'old-a1111', v: 1, t: 1 },
+    { c: 'sites', k: 'new-b2222', v: 1, t: 5 },
+    { c: 'sites', k: 'gone-c3333', v: null, t: 9 },
+    { c: 'sites', k: 'evil.com', v: 1, t: 9 },
+    { c: 'sites', k: 'x-a1111/../y', v: 1, t: 9 },
+    { c: 'posts', k: 'post-d4444', v: 1, t: 9 },
+    { c: 'sites', k: 'new-b2222', v: 1, t: 2 },
+  ]
+  let n = 0
+  const fake = (async (url: string) => (n++ === 0 ? new Response(JSON.stringify({ entries })) : Promise.reject(new Error('down')))) as typeof fetch
+  const got = await sharedSites(fake)
+  assert.deepEqual(got.map((s) => s.url), ['https://new-b2222.ms.computer', 'https://old-a1111.ms.computer'])
+  assert.equal(got[0].source, 'shared')
+  assert.equal((await sharedSites(fake, 1)).length, 0) // both copies fail now: nothing, no throw
+  const merged = mergeSites({ sites: [{ url: 'https://old-a1111.ms.computer', name: 'Old' }], exclude: ['https://new-b2222.ms.computer'] }, [], got)
+  assert.deepEqual(merged.map((s) => [s.name, s.source]), [['Old', 'list']])
+})

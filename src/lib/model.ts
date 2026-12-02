@@ -53,7 +53,7 @@ export interface Site {
   name: string
   repo: string | null
   /** where Watchtower learned of it */
-  source: 'list' | 'topic'
+  source: 'list' | 'topic' | 'shared'
 }
 
 export interface Incident {
@@ -182,10 +182,12 @@ export function incidents(checks: { at: string; c: Check }[]): Incident[] {
 }
 
 /** Runs where at least OUTAGE_SHARE of the sites (and OUTAGE_MIN) were down, grouped into stretches. */
-export function outages(runs: Run[]): Outage[] {
+/** `counted`: the sites that say something about ms.computer as a whole (not ones people shared, which may never have been up). */
+export function outages(runs: Run[], counted?: ReadonlySet<string>): Outage[] {
   const out: Outage[] = []
   let open: Outage | null = null
-  for (const r of runs) {
+  for (const run of runs) {
+    const r = counted ? { ...run, checks: run.checks.filter((c) => counted.has(c.url)) } : run
     const down = r.checks.filter((c) => !c.up).length
     const bad = r.checks.length > 0 && down >= OUTAGE_MIN && down / r.checks.length >= OUTAGE_SHARE
     if (bad) {
@@ -233,7 +235,7 @@ export function summarize(runs: Run[], sites: Site[], now: Date, run: Run['run']
   const day = now.getTime() - 24 * HOUR
   const inWindow = runs.filter((r) => Date.parse(r.at) >= start && Date.parse(r.at) < end)
   const sorted = inWindow.filter(validRun).sort((a, b) => a.at.localeCompare(b.at))
-  const outs = outages(sorted)
+  const outs = outages(sorted, new Set(sites.filter((x) => x.source !== 'shared').map((x) => x.url)))
 
   const hours = Array.from({ length: WINDOW_HOURS }, (_, i) => new Date(start + i * HOUR).toISOString())
   const runsPerHour = hours.map(() => 0)

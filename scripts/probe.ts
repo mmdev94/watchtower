@@ -150,8 +150,32 @@ export async function topicSites(get: Get, lookups = 30): Promise<Site[]> {
   return out
 }
 
-/** The list for this run: the config's sites first, then tagged repos; no duplicates, nothing excluded. */
-export function mergeSites(config: Config, topic: Site[]): Site[] {
+/** Where people share ms.computer sites in Shipyard's showcase: its own storage, public like the sites. */
+export const SHARED_FROM = ['https://shipyard-h0413.ms.computer', 'https://shipyard-v2-x9373.ms.computer']
+const SITE_NAME = /^[a-z0-9](?:[a-z0-9-]{0,48}[a-z0-9])?-[a-z]\d{4}$/
+/**
+ * Sites people shared in the showcase: only the address is used, and only a
+ * real ms.computer one. At most `max` of them, the latest first, so nobody can
+ * make each run longer by sharing thousands. Never throws.
+ */
+export async function sharedSites(fetchImpl: typeof fetch = fetch, max = 60): Promise<Site[]> {
+  const seen = new Map<string, number>()
+  for (const base of SHARED_FROM) {
+    try {
+      const r = await fetchImpl(`${base}/_store/export`, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(15_000) })
+      if (!r.ok) continue
+      const j = (await r.json()) as { entries?: { c?: unknown; k?: unknown; v?: unknown; t?: unknown }[] }
+      for (const e of Array.isArray(j.entries) ? j.entries.slice(0, 100_000) : [])
+        if (e.c === 'sites' && e.v === 1 && typeof e.k === 'string' && SITE_NAME.test(e.k) && typeof e.t === 'number') seen.set(e.k, Math.max(seen.get(e.k) ?? 0, e.t))
+    } catch {
+      /* that copy of Shipyard isn't there: no sites from it */
+    }
+  }
+  return [...seen].sort((a, b) => b[1] - a[1]).slice(0, max).map(([k]) => ({ url: `https://${k}.ms.computer`, name: nameFromHost(`${k}.ms.computer`), repo: null, source: 'shared' as const }))
+}
+
+/** The list for this run: the config's sites first, then tagged repos, then shared ones; no duplicates, nothing excluded. */
+export function mergeSites(config: Config, topic: Site[], shared: Site[] = []): Site[] {
   const seen = new Set(config.exclude.map((u) => msUrl(u) ?? u))
   const out: Site[] = []
   const add = (s: Site) => {
@@ -168,6 +192,7 @@ export function mergeSites(config: Config, topic: Site[]): Site[] {
     if (listed && !listed.repo) listed.repo = s.repo
     add(s)
   }
+  for (const s of shared) add(s)
   return out
 }
 
@@ -279,7 +304,9 @@ async function main() {
       console.log(`Couldn’t search GitHub for tagged repos (${(e as Error).message}); using the last list.`)
     }
   }
-  const sites = mergeSites(config, topic)
+  const shared = await sharedSites()
+  if (shared.length) console.log(`Shared in Shipyard's showcase: ${shared.length}`)
+  const sites = mergeSites(config, topic, shared)
 
   const env = process.env
   const run: Run = {

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { badgeSvg, badgeText } from './badge.ts'
-import { incidents, msUrl, nameFromHost, percentile, slug, summarize, type Check, type Run, type Site } from './model.ts'
+import { incidents, msUrl, outages, nameFromHost, percentile, slug, summarize, type Check, type Run, type Site } from './model.ts'
 
 const ok = (url: string, ttfb = 400, upstream: string | null = 'replica'): Check => ({
   url, up: true, status: 200, ttfb, total: ttfb + 20, dns: 5, connect: 20, tls: 60, wait: ttfb - 60, upstream, colo: 'DFW', bytes: 1000, error: null, tries: 1,
@@ -150,4 +150,15 @@ test('feeds: one entry per event, stable ids, escaped', async () => {
   const xml = atom({ id: 'x', title: 'A & <B>', self: 's', link: 'l', updated: s.generated, entries: b })
   assert.match(xml, /A &amp; &lt;B&gt;/)
   assert.equal((xml.match(/<entry>/g) ?? []).length, 2)
+})
+
+test('sites people shared don’t count towards a network-wide outage', () => {
+  const at = (i: number) => new Date(Date.UTC(2026, 11, 2, 12, i * 5)).toISOString()
+  const c = (url: string, up: boolean) => ({ url, up, status: up ? 200 : 503, ttfb: 1, total: 1, dns: null, connect: null, tls: null, wait: null, upstream: null, colo: null, bytes: null, tries: 1, error: null })
+  const listed = ['a', 'b', 'c', 'd'].map((x) => `https://${x}-a1111.ms.computer`)
+  const shared = ['e', 'f', 'g', 'h', 'i', 'j'].map((x) => `https://${x}-a1111.ms.computer`)
+  const runs = [0, 1, 2].map((i) => ({ v: 1 as const, at: at(i), run: null, sha: null, checks: [...listed.map((u) => c(u, true)), ...shared.map((u) => c(u, false))] }))
+  const sites = [...listed.map((url) => ({ url, name: 'x', repo: null, source: 'list' as const })), ...shared.map((url) => ({ url, name: 'y', repo: null, source: 'shared' as const }))]
+  assert.equal(summarize(runs, sites, new Date(at(3))).network.outages.length, 0)
+  assert.equal(outages(runs).length, 1, 'counting everything would call it an outage')
 })
