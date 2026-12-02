@@ -4,8 +4,15 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T19:35:42.742Z</updated>
+  <updated>2026-12-02T19:41:02.063Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:taonoise-m9728:down:2026-12-02T19:41:02.063Z</id>
+    <title>TaoNoise is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T19:41:02.063Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taonoise-m9728"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:watchtower-p1988:up:2026-12-02T19:30:41.989Z</id>
     <title>Watchtower is back up after 5 min</title>
@@ -697,13 +704,6 @@
     <title>Letter to the Future is down: HTTP 503 (service unavailable)</title>
     <updated>2026-12-02T18:58:46.232Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/letter-to-the-future-y2765"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:three-frames-z4449:down:2026-12-02T18:58:46.232Z</id>
-    <title>Three Frames is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-02T18:58:46.232Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/three-frames-z4449"/>
     <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
   </entry>
 </feed>
