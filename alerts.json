@@ -29,8 +29,8 @@
   "the-1024-g4125": "up",
   "nexus24-a9829": "up",
   "deploy-doctor-d1556": "up",
-  "taodrop-x2274": "up",
-  "taoradar-c3561": "up",
+  "taodrop-x2274": "down",
+  "taoradar-c3561": "down",
   "chrono-n2732": "up",
   "calm-space-z5942": "up",
   "sn24-explained-x6656": "up",
@@ -45,8 +45,8 @@
   "agentmart-e0613": "up",
   "jmercury-j7764": "up",
   "hull-landscape-i4367": "up",
-  "shipyard-h0413": "up",
-  "ms-test-c6339": "up",
+  "shipyard-h0413": "down",
+  "ms-test-c6339": "down",
   "network": "up"
  }
 }
