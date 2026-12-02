@@ -4,8 +4,36 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T11:01:30.798Z</updated>
+  <updated>2026-12-02T11:06:39.842Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:taodrop-x2274:up:2026-12-02T10:35:27.566Z</id>
+    <title>TaoDrop is back up after 31 min</title>
+    <updated>2026-12-02T11:06:39.842Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taodrop-x2274"/>
+    <summary>Down since 2026-12-02T10:35:27.566Z (6 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:taoradar-c3561:up:2026-12-02T10:30:20.546Z</id>
+    <title>TaoRadar is back up after 36 min</title>
+    <updated>2026-12-02T11:06:39.842Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taoradar-c3561"/>
+    <summary>Down since 2026-12-02T10:30:20.546Z (7 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:taonoise-m9728:down:2026-12-02T11:06:39.842Z</id>
+    <title>TaoNoise is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T11:06:39.842Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taonoise-m9728"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:shipyard-h0413:up:2026-12-02T11:01:30.798Z</id>
+    <title>Shipyard is back up after 5 min</title>
+    <updated>2026-12-02T11:06:39.842Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/shipyard-h0413"/>
+    <summary>Down since 2026-12-02T11:01:30.798Z (1 failed checks).</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:the-1024-g4125:up:2026-12-02T10:56:10.544Z</id>
     <title>The 1024 is back up after 5 min</title>
@@ -677,33 +705,5 @@
     <updated>2026-12-02T09:43:45.262Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/taonoise-m9728"/>
     <summary>Down since 2026-12-02T09:33:14.413Z (2 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:ms-test-c6339:up:2026-12-02T09:38:21.343Z</id>
-    <title>Ms Test is back up after 5 min</title>
-    <updated>2026-12-02T09:43:45.262Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/ms-test-c6339"/>
-    <summary>Down since 2026-12-02T09:38:21.343Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:watchtower-p1988:down:2026-12-02T09:38:21.343Z</id>
-    <title>Watchtower is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-02T09:38:21.343Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/watchtower-p1988"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:the-1024-g4125:down:2026-12-02T09:38:21.343Z</id>
-    <title>The 1024 is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-02T09:38:21.343Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/the-1024-g4125"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:ms-test-c6339:down:2026-12-02T09:38:21.343Z</id>
-    <title>Ms Test is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-02T09:38:21.343Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/ms-test-c6339"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
   </entry>
 </feed>
