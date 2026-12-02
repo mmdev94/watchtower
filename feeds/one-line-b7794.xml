@@ -4,8 +4,15 @@
   <title>Watchtower: One Line</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/one-line-b7794.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/site/one-line-b7794"/>
-  <updated>2026-12-02T09:12:35.506Z</updated>
+  <updated>2026-12-02T10:09:32.533Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:one-line-b7794:down:2026-12-02T10:09:32.533Z</id>
+    <title>One Line is down: No answer within 15 s</title>
+    <updated>2026-12-02T10:09:32.533Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/one-line-b7794"/>
+    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:one-line-b7794:up:2026-12-02T09:07:30.258Z</id>
     <title>One Line is back up after 5 min</title>
