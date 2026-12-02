@@ -4,8 +4,15 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T12:55:25.341Z</updated>
+  <updated>2026-12-02T13:00:39.839Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:watchtower-p1988:up:2026-12-02T12:55:25.341Z</id>
+    <title>Watchtower is back up after 5 min</title>
+    <updated>2026-12-02T13:00:39.839Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/watchtower-p1988"/>
+    <summary>Down since 2026-12-02T12:55:25.341Z (1 failed checks).</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:watchtower-p1988:down:2026-12-02T12:55:25.341Z</id>
     <title>Watchtower is down: HTTP 503 (service unavailable)</title>
@@ -697,13 +704,6 @@
     <title>AgentMart is down: No answer within 15 s</title>
     <updated>2026-12-02T10:46:00.935Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/agentmart-e0613"/>
-    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:down:2026-12-02T10:46:00.935Z</id>
-    <title>J Mercury is down: No answer within 15 s</title>
-    <updated>2026-12-02T10:46:00.935Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
     <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart. Many other sites were down at the same time, so this was likely ms.computer itself.</summary>
   </entry>
 </feed>
