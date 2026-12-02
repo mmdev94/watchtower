@@ -4,8 +4,36 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T09:22:55.299Z</updated>
+  <updated>2026-12-02T09:28:03.734Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:watchtower-p1988:up:2026-12-02T09:17:51.645Z</id>
+    <title>Watchtower is back up after 10 min</title>
+    <updated>2026-12-02T09:28:03.734Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/watchtower-p1988"/>
+    <summary>Down since 2026-12-02T09:17:51.645Z (2 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:taodrop-x2274:up:2026-12-02T09:07:30.258Z</id>
+    <title>TaoDrop is back up after 21 min</title>
+    <updated>2026-12-02T09:28:03.734Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taodrop-x2274"/>
+    <summary>Down since 2026-12-02T09:07:30.258Z (4 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:taoradar-c3561:up:2026-12-02T08:57:11.370Z</id>
+    <title>TaoRadar is back up after 31 min</title>
+    <updated>2026-12-02T09:28:03.734Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taoradar-c3561"/>
+    <summary>Down since 2026-12-02T08:57:11.370Z (6 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:taonoise-m9728:up:2026-12-02T09:17:51.645Z</id>
+    <title>TaoNoise is back up after 10 min</title>
+    <updated>2026-12-02T09:28:03.734Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taonoise-m9728"/>
+    <summary>Down since 2026-12-02T09:17:51.645Z (2 failed checks).</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:ms-test-c6339:up:2026-12-02T09:17:51.645Z</id>
     <title>Ms Test is back up after 5 min</title>
@@ -677,33 +705,5 @@
     <updated>2026-12-02T08:10:38.843Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/taoradar-c3561"/>
     <summary>Down since 2026-12-02T08:05:17.136Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:taonoise-m9728:up:2026-12-02T07:29:02.836Z</id>
-    <title>TaoNoise is back up after 42 min</title>
-    <updated>2026-12-02T08:10:38.843Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/taonoise-m9728"/>
-    <summary>Down since 2026-12-02T07:29:02.836Z (8 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:shipyard-h0413:up:2026-12-02T08:05:17.136Z</id>
-    <title>Shipyard is back up after 5 min</title>
-    <updated>2026-12-02T08:10:38.843Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/shipyard-h0413"/>
-    <summary>Down since 2026-12-02T08:05:17.136Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:taoradar-c3561:down:2026-12-02T08:05:17.136Z</id>
-    <title>TaoRadar is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-02T08:05:17.136Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/taoradar-c3561"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:shipyard-h0413:down:2026-12-02T08:05:17.136Z</id>
-    <title>Shipyard is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-02T08:05:17.136Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/shipyard-h0413"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
   </entry>
 </feed>
