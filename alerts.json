@@ -26,17 +26,17 @@
  },
  "state": {
   "watchtower-p1988": "up",
-  "the-1024-g4125": "down",
-  "nexus24-a9829": "down",
+  "the-1024-g4125": "up",
+  "nexus24-a9829": "up",
   "deploy-doctor-d1556": "up",
   "taodrop-x2274": "down",
   "taoradar-c3561": "down",
-  "chrono-n2732": "down",
+  "chrono-n2732": "up",
   "calm-space-z5942": "up",
   "sn24-explained-x6656": "up",
-  "full-rack-h1272": "down",
-  "slime-atlas-f8729": "down",
-  "one-line-b7794": "down",
+  "full-rack-h1272": "up",
+  "slime-atlas-f8729": "up",
+  "one-line-b7794": "up",
   "web-rewind-v0341": "up",
   "imprint-r4756": "up",
   "letter-to-the-future-y2765": "up",
@@ -47,6 +47,6 @@
   "hull-landscape-i4367": "up",
   "shipyard-h0413": "up",
   "ms-test-c6339": "up",
-  "network": "down"
+  "network": "up"
  }
 }
