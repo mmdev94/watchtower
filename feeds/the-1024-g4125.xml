@@ -4,8 +4,15 @@
   <title>Watchtower: The 1024</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/the-1024-g4125.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/site/the-1024-g4125"/>
-  <updated>2026-12-02T16:07:37.646Z</updated>
+  <updated>2026-12-02T16:23:12.728Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:the-1024-g4125:down:2026-12-02T16:23:12.728Z</id>
+    <title>The 1024 is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T16:23:12.728Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/the-1024-g4125"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:the-1024-g4125:up:2026-12-02T15:46:53.137Z</id>
     <title>The 1024 is back up after 21 min</title>
