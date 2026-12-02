@@ -4,8 +4,15 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T11:06:39.842Z</updated>
+  <updated>2026-12-02T11:11:46.027Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:taonoise-m9728:up:2026-12-02T11:06:39.842Z</id>
+    <title>TaoNoise is back up after 5 min</title>
+    <updated>2026-12-02T11:11:46.027Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taonoise-m9728"/>
+    <summary>Down since 2026-12-02T11:06:39.842Z (1 failed checks).</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:taodrop-x2274:up:2026-12-02T10:35:27.566Z</id>
     <title>TaoDrop is back up after 31 min</title>
@@ -697,13 +704,6 @@
     <title>TaoRadar is back up after 11 min</title>
     <updated>2026-12-02T09:43:45.262Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/taoradar-c3561"/>
-    <summary>Down since 2026-12-02T09:33:14.413Z (2 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:taonoise-m9728:up:2026-12-02T09:33:14.413Z</id>
-    <title>TaoNoise is back up after 11 min</title>
-    <updated>2026-12-02T09:43:45.262Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/taonoise-m9728"/>
     <summary>Down since 2026-12-02T09:33:14.413Z (2 failed checks).</summary>
   </entry>
 </feed>
