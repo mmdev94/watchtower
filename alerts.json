@@ -44,9 +44,9 @@
   "taonoise-m9728": "up",
   "agentmart-e0613": "up",
   "jmercury-j7764": "up",
-  "hull-landscape-i4367": "up",
+  "hull-landscape-i4367": "down",
   "shipyard-h0413": "up",
   "ms-test-c6339": "up",
-  "network": "down"
+  "network": "up"
  }
 }

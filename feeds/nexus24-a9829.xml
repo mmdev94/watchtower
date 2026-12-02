@@ -4,8 +4,15 @@
   <title>Watchtower: NEXUS24</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/nexus24-a9829.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/site/nexus24-a9829"/>
-  <updated>2026-12-02T03:15:39.423Z</updated>
+  <updated>2026-12-02T03:20:45.118Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:nexus24-a9829:up:2026-12-02T03:15:39.423Z</id>
+    <title>NEXUS24 is back up after 5 min</title>
+    <updated>2026-12-02T03:20:45.118Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/nexus24-a9829"/>
+    <summary>Down since 2026-12-02T03:15:39.423Z (1 failed checks).</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:nexus24-a9829:down:2026-12-02T03:15:39.423Z</id>
     <title>NEXUS24 is down: HTTP 503 (service unavailable)</title>
