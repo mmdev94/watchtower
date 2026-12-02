@@ -4,8 +4,15 @@
   <title>Watchtower: Shipyard</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/shipyard-h0413.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/site/shipyard-h0413"/>
-  <updated>2026-12-02T03:41:31.098Z</updated>
+  <updated>2026-12-02T03:51:50.373Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:shipyard-h0413:up:2026-12-02T03:41:31.098Z</id>
+    <title>Shipyard is back up after 10 min</title>
+    <updated>2026-12-02T03:51:50.373Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/shipyard-h0413"/>
+    <summary>Down since 2026-12-02T03:41:31.098Z (2 failed checks).</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:shipyard-h0413:down:2026-12-02T03:41:31.098Z</id>
     <title>Shipyard is down: HTTP 503 (service unavailable)</title>
