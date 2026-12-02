@@ -4,8 +4,15 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T07:18:42.164Z</updated>
+  <updated>2026-12-02T07:23:52.563Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:taodrop-x2274:down:2026-12-02T07:23:52.563Z</id>
+    <title>TaoDrop is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T07:23:52.563Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taodrop-x2274"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:taodrop-x2274:up:2026-12-02T07:13:33.671Z</id>
     <title>TaoDrop is back up after 5 min</title>
@@ -697,13 +704,6 @@
     <title>Watchtower is back up after 5 min</title>
     <updated>2026-12-02T03:20:45.118Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/watchtower-p1988"/>
-    <summary>Down since 2026-12-02T03:15:39.423Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:the-1024-g4125:up:2026-12-02T03:15:39.423Z</id>
-    <title>The 1024 is back up after 5 min</title>
-    <updated>2026-12-02T03:20:45.118Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/the-1024-g4125"/>
     <summary>Down since 2026-12-02T03:15:39.423Z (1 failed checks).</summary>
   </entry>
 </feed>
