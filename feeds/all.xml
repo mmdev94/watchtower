@@ -4,8 +4,92 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T16:28:22.838Z</updated>
+  <updated>2026-12-02T16:33:32.994Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:network:up:2026-12-02T16:28:22.838Z</id>
+    <title>ms.computer outage over after 5 min</title>
+    <updated>2026-12-02T16:33:32.994Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/"/>
+    <summary>Most sites answer again.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:watchtower-p1988:down:2026-12-02T16:33:32.994Z</id>
+    <title>Watchtower is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T16:33:32.994Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/watchtower-p1988"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:nexus24-a9829:up:2026-12-02T16:28:22.838Z</id>
+    <title>NEXUS24 is back up after 5 min</title>
+    <updated>2026-12-02T16:33:32.994Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/nexus24-a9829"/>
+    <summary>Down since 2026-12-02T16:28:22.838Z (1 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:chrono-n2732:up:2026-12-02T16:28:22.838Z</id>
+    <title>Chrono is back up after 5 min</title>
+    <updated>2026-12-02T16:33:32.994Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/chrono-n2732"/>
+    <summary>Down since 2026-12-02T16:28:22.838Z (1 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:calm-space-z5942:up:2026-12-02T16:28:22.838Z</id>
+    <title>Calm Space is back up after 5 min</title>
+    <updated>2026-12-02T16:33:32.994Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/calm-space-z5942"/>
+    <summary>Down since 2026-12-02T16:28:22.838Z (1 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:sn24-explained-x6656:up:2026-12-02T16:28:22.838Z</id>
+    <title>ms.computer, explained is back up after 5 min</title>
+    <updated>2026-12-02T16:33:32.994Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/sn24-explained-x6656"/>
+    <summary>Down since 2026-12-02T16:28:22.838Z (1 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:full-rack-h1272:up:2026-12-02T16:28:22.838Z</id>
+    <title>Full Rack is back up after 5 min</title>
+    <updated>2026-12-02T16:33:32.994Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/full-rack-h1272"/>
+    <summary>Down since 2026-12-02T16:28:22.838Z (1 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:slime-atlas-f8729:up:2026-12-02T16:28:22.838Z</id>
+    <title>Slime Dispatch is back up after 5 min</title>
+    <updated>2026-12-02T16:33:32.994Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/slime-atlas-f8729"/>
+    <summary>Down since 2026-12-02T16:28:22.838Z (1 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:one-line-b7794:up:2026-12-02T16:28:22.838Z</id>
+    <title>One Line is back up after 5 min</title>
+    <updated>2026-12-02T16:33:32.994Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/one-line-b7794"/>
+    <summary>Down since 2026-12-02T16:28:22.838Z (1 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:web-rewind-v0341:up:2026-12-02T16:28:22.838Z</id>
+    <title>Web Rewind is back up after 5 min</title>
+    <updated>2026-12-02T16:33:32.994Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/web-rewind-v0341"/>
+    <summary>Down since 2026-12-02T16:28:22.838Z (1 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:jmercury-j7764:up:2026-12-02T16:28:22.838Z</id>
+    <title>J Mercury is back up after 5 min</title>
+    <updated>2026-12-02T16:33:32.994Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
+    <summary>Down since 2026-12-02T16:28:22.838Z (1 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:shipyard-h0413:down:2026-12-02T16:33:32.994Z</id>
+    <title>Shipyard is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T16:33:32.994Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/shipyard-h0413"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:network:down:2026-12-02T16:28:22.838Z</id>
     <title>ms.computer outage: 14 of 22 sites down</title>
@@ -621,89 +705,5 @@
     <updated>2026-12-02T13:05:48.040Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/taonoise-m9728"/>
     <summary>Down since 2026-12-02T12:29:28.348Z (7 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:watchtower-p1988:up:2026-12-02T12:55:25.341Z</id>
-    <title>Watchtower is back up after 5 min</title>
-    <updated>2026-12-02T13:00:39.839Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/watchtower-p1988"/>
-    <summary>Down since 2026-12-02T12:55:25.341Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:watchtower-p1988:down:2026-12-02T12:55:25.341Z</id>
-    <title>Watchtower is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-02T12:55:25.341Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/watchtower-p1988"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:taodrop-x2274:down:2026-12-02T12:55:25.341Z</id>
-    <title>TaoDrop is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-02T12:55:25.341Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/taodrop-x2274"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:up:2026-12-02T12:45:08.930Z</id>
-    <title>J Mercury is back up after 10 min</title>
-    <updated>2026-12-02T12:55:25.341Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Down since 2026-12-02T12:45:08.930Z (2 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:hull-landscape-i4367:up:2026-12-02T12:45:08.930Z</id>
-    <title>Hull Custom Landscape is back up after 10 min</title>
-    <updated>2026-12-02T12:55:25.341Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/hull-landscape-i4367"/>
-    <summary>Down since 2026-12-02T12:45:08.930Z (2 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:taodrop-x2274:up:2026-12-02T12:34:37.559Z</id>
-    <title>TaoDrop is back up after 16 min</title>
-    <updated>2026-12-02T12:50:14.461Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/taodrop-x2274"/>
-    <summary>Down since 2026-12-02T12:34:37.559Z (3 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:chrono-n2732:up:2026-12-02T12:45:08.930Z</id>
-    <title>Chrono is back up after 5 min</title>
-    <updated>2026-12-02T12:50:14.461Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/chrono-n2732"/>
-    <summary>Down since 2026-12-02T12:45:08.930Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:full-rack-h1272:up:2026-12-02T12:45:08.930Z</id>
-    <title>Full Rack is back up after 5 min</title>
-    <updated>2026-12-02T12:50:14.461Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/full-rack-h1272"/>
-    <summary>Down since 2026-12-02T12:45:08.930Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:slime-atlas-f8729:up:2026-12-02T12:45:08.930Z</id>
-    <title>Slime Dispatch is back up after 5 min</title>
-    <updated>2026-12-02T12:50:14.461Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/slime-atlas-f8729"/>
-    <summary>Down since 2026-12-02T12:45:08.930Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:one-line-b7794:up:2026-12-02T12:45:08.930Z</id>
-    <title>One Line is back up after 5 min</title>
-    <updated>2026-12-02T12:50:14.461Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/one-line-b7794"/>
-    <summary>Down since 2026-12-02T12:45:08.930Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:agentmart-e0613:up:2026-12-02T12:45:08.930Z</id>
-    <title>AgentMart is back up after 5 min</title>
-    <updated>2026-12-02T12:50:14.461Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/agentmart-e0613"/>
-    <summary>Down since 2026-12-02T12:45:08.930Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:the-1024-g4125:up:2026-12-02T12:39:54.694Z</id>
-    <title>The 1024 is back up after 5 min</title>
-    <updated>2026-12-02T12:45:08.930Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/the-1024-g4125"/>
-    <summary>Down since 2026-12-02T12:39:54.694Z (1 failed checks).</summary>
   </entry>
 </feed>
