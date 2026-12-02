@@ -4,8 +4,15 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T08:21:02.138Z</updated>
+  <updated>2026-12-02T08:26:05.450Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:taoradar-c3561:down:2026-12-02T08:26:05.450Z</id>
+    <title>TaoRadar is down: HTTP 503 (service unavailable)</title>
+    <updated>2026-12-02T08:26:05.450Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taoradar-c3561"/>
+    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:network:up:2026-12-02T08:15:41.305Z</id>
     <title>ms.computer outage over after 5 min</title>
@@ -697,13 +704,6 @@
     <title>TaoNoise is down: HTTP 503 (service unavailable)</title>
     <updated>2026-12-02T06:42:30.896Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/taonoise-m9728"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:taoradar-c3561:down:2026-12-02T06:37:13.954Z</id>
-    <title>TaoRadar is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-02T06:37:13.954Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/taoradar-c3561"/>
     <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
   </entry>
 </feed>
