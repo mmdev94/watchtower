@@ -4,8 +4,15 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T07:03:11.395Z</updated>
+  <updated>2026-12-02T07:08:22.637Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:taoradar-c3561:up:2026-12-02T06:57:59.394Z</id>
+    <title>TaoRadar is back up after 10 min</title>
+    <updated>2026-12-02T07:08:22.637Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taoradar-c3561"/>
+    <summary>Down since 2026-12-02T06:57:59.394Z (2 failed checks).</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:taodrop-x2274:up:2026-12-02T06:57:59.394Z</id>
     <title>TaoDrop is back up after 5 min</title>
@@ -697,13 +704,6 @@
     <title>Full Rack is back up after 5 min</title>
     <updated>2026-12-02T03:20:45.118Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/full-rack-h1272"/>
-    <summary>Down since 2026-12-02T03:15:39.423Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:one-line-b7794:up:2026-12-02T03:15:39.423Z</id>
-    <title>One Line is back up after 5 min</title>
-    <updated>2026-12-02T03:20:45.118Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/one-line-b7794"/>
     <summary>Down since 2026-12-02T03:15:39.423Z (1 failed checks).</summary>
   </entry>
 </feed>
