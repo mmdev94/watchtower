@@ -4,8 +4,36 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-02T07:13:33.671Z</updated>
+  <updated>2026-12-02T07:18:42.164Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:taodrop-x2274:up:2026-12-02T07:13:33.671Z</id>
+    <title>TaoDrop is back up after 5 min</title>
+    <updated>2026-12-02T07:18:42.164Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taodrop-x2274"/>
+    <summary>Down since 2026-12-02T07:13:33.671Z (1 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:taoradar-c3561:up:2026-12-02T07:13:33.671Z</id>
+    <title>TaoRadar is back up after 5 min</title>
+    <updated>2026-12-02T07:18:42.164Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taoradar-c3561"/>
+    <summary>Down since 2026-12-02T07:13:33.671Z (1 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:chrono-n2732:up:2026-12-02T07:13:33.671Z</id>
+    <title>Chrono is back up after 5 min</title>
+    <updated>2026-12-02T07:18:42.164Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/chrono-n2732"/>
+    <summary>Down since 2026-12-02T07:13:33.671Z (1 failed checks).</summary>
+  </entry>
+  <entry>
+    <id>tag:watchtower,2026:taonoise-m9728:up:2026-12-02T07:13:33.671Z</id>
+    <title>TaoNoise is back up after 5 min</title>
+    <updated>2026-12-02T07:18:42.164Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/taonoise-m9728"/>
+    <summary>Down since 2026-12-02T07:13:33.671Z (1 failed checks).</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:taodrop-x2274:down:2026-12-02T07:13:33.671Z</id>
     <title>TaoDrop is down: No answer within 15 s</title>
@@ -676,34 +704,6 @@
     <title>The 1024 is back up after 5 min</title>
     <updated>2026-12-02T03:20:45.118Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/the-1024-g4125"/>
-    <summary>Down since 2026-12-02T03:15:39.423Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:nexus24-a9829:up:2026-12-02T03:15:39.423Z</id>
-    <title>NEXUS24 is back up after 5 min</title>
-    <updated>2026-12-02T03:20:45.118Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/nexus24-a9829"/>
-    <summary>Down since 2026-12-02T03:15:39.423Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:deploy-doctor-d1556:up:2026-12-02T03:15:39.423Z</id>
-    <title>Deploy Doctor is back up after 5 min</title>
-    <updated>2026-12-02T03:20:45.118Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/deploy-doctor-d1556"/>
-    <summary>Down since 2026-12-02T03:15:39.423Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:taodrop-x2274:up:2026-12-02T03:15:39.423Z</id>
-    <title>TaoDrop is back up after 5 min</title>
-    <updated>2026-12-02T03:20:45.118Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/taodrop-x2274"/>
-    <summary>Down since 2026-12-02T03:15:39.423Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:taoradar-c3561:up:2026-12-02T03:15:39.423Z</id>
-    <title>TaoRadar is back up after 5 min</title>
-    <updated>2026-12-02T03:20:45.118Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/taoradar-c3561"/>
     <summary>Down since 2026-12-02T03:15:39.423Z (1 failed checks).</summary>
   </entry>
 </feed>
