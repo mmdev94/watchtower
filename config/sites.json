@@ -21,7 +21,8 @@
     { "url": "https://taonoise-m9728.ms.computer", "name": "TaoNoise" },
     { "url": "https://agentmart-e0613.ms.computer", "name": "AgentMart" },
     { "url": "https://jmercury-j7764.ms.computer", "name": "J Mercury" },
-    { "url": "https://hull-landscape-i4367.ms.computer", "name": "Hull Custom Landscape" }
+    { "url": "https://hull-landscape-i4367.ms.computer", "name": "Hull Custom Landscape" },
+    { "url": "https://deaddrop-t6036.ms.computer", "name": "Dead Drop" }
   ],
   "exclude": []
 }
