@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { test } from 'node:test'
 import type { Check, Site, Summary } from '../src/lib/model.ts'
-import { check, checkAll, logLine, mergeSites, readRuns, topicSites, write } from './probe.ts'
+import { check, checkAll, logLine, mergeSites, pageMeta, readRuns, topicSites, write } from './probe.ts'
 
 const fake = (url: string, up: boolean, extra: Partial<Check> = {}): Check => ({
   url, up, status: up ? 200 : 503, ttfb: up ? 100 : null, total: up ? 120 : null, dns: 1, connect: 2, tls: 3, wait: 97, upstream: up ? 'replica' : null, colo: 'IAD', bytes: 10, error: null, tries: 1, ...extra,
@@ -122,4 +122,27 @@ test('sites shared in the showcase: real ms.computer names only, the latest firs
   assert.equal((await sharedSites(fake, 1)).length, 0) // both copies fail now: nothing, no throw
   const merged = mergeSites({ sites: [{ url: 'https://old-a1111.ms.computer', name: 'Old' }], exclude: ['https://new-b2222.ms.computer'] }, [], got)
   assert.deepEqual(merged.map((s) => [s.name, s.source]), [['Old', 'list']])
+})
+
+test('pageMeta: the preview picture, as a full ms.computer address', () => {
+  const base = 'https://deaddrop-t6036.ms.computer/'
+  const html = `<head><meta property="og:image:width" content="1200"><meta property="og:image" content="/share.png?v=2&amp;x=1" /></head>`
+  assert.deepEqual(pageMeta(html, {}, base), { image: 'https://deaddrop-t6036.ms.computer/share.png?v=2&x=1', frames: true })
+  // twitter:image when there's no og:image; single quotes, name=
+  assert.equal(pageMeta(`<meta name='twitter:image' content='https://a-b1234.ms.computer/og.png'>`, {}, base).image, 'https://a-b1234.ms.computer/og.png')
+  // pictures elsewhere, or not https, aren't kept
+  assert.equal(pageMeta(`<meta property="og:image" content="https://evil.example/x.png">`, {}, base).image, null)
+  assert.equal(pageMeta(`<meta property="og:image" content="http://a-b1234.ms.computer/x.png">`, {}, base).image, null)
+  assert.equal(pageMeta('<title>no picture</title>', {}, base).image, null)
+})
+
+test('pageMeta: whether the page may be shown in a frame', () => {
+  const b = 'https://x-a1234.ms.computer/'
+  assert.equal(pageMeta('', { 'content-security-policy': "default-src 'none'; frame-ancestors 'none'" }, b).frames, false)
+  assert.equal(pageMeta('', { 'content-security-policy': "frame-ancestors 'self'" }, b).frames, false)
+  assert.equal(pageMeta('', { 'content-security-policy': 'frame-ancestors https://*.ms.computer' }, b).frames, true)
+  assert.equal(pageMeta('', { 'content-security-policy': 'frame-ancestors *' }, b).frames, true)
+  assert.equal(pageMeta('', { 'x-frame-options': 'DENY' }, b).frames, false)
+  assert.equal(pageMeta('', { 'x-frame-options': 'SAMEORIGIN' }, b).frames, false)
+  assert.equal(pageMeta('', {}, b).frames, true)
 })

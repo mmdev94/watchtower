@@ -54,6 +54,10 @@ export interface Site {
   repo: string | null
   /** where Watchtower learned of it */
   source: 'list' | 'topic' | 'shared'
+  /** the picture the site names for link previews (og:image), when it's on ms.computer */
+  image?: string | null
+  /** false when the site says it may not be shown inside another page */
+  frames?: boolean
 }
 
 export interface Incident {

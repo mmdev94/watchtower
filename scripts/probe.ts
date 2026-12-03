@@ -8,6 +8,7 @@
 // user-agent that says who's asking. Nothing else.
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises'
 import https from 'node:https'
+import type { IncomingHttpHeaders } from 'node:http'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { badgeSvg } from '../src/lib/badge.ts'
@@ -34,6 +35,45 @@ const ERRORS: Record<string, string> = {
 export const errorWords = (code: string | undefined, message: string) => (code && ERRORS[code]) || message || 'Request failed'
 
 const ms = (from: number, to: number | null) => (to == null ? null : Math.round(to - from))
+
+/** What a page says about itself, from the start of its HTML and its headers. */
+export interface PageMeta {
+  image: string | null
+  frames: boolean
+}
+const HEAD_BYTES = 256 * 1024
+
+/**
+ * The page's preview picture (og:image, else twitter:image) as a full address,
+ * kept only if it's https on ms.computer; and whether the page may be shown in
+ * a frame on another ms.computer site (X-Frame-Options, CSP frame-ancestors).
+ */
+export function pageMeta(html: string, headers: IncomingHttpHeaders, base: string): PageMeta {
+  const csp = [headers['content-security-policy']].flat().join(';')
+  const ancestors = /frame-ancestors([^;]*)/i.exec(csp)?.[1].trim().split(/\s+/).filter(Boolean) ?? null
+  const xfo = String(headers['x-frame-options'] ?? '').toLowerCase()
+  const frames = ancestors
+    ? ancestors.some((a) => a === '*' || a === 'https:' || /^https:\/\/\*\.ms\.computer\/?$/i.test(a))
+    : !/deny|sameorigin/.test(xfo)
+  let image: string | null = null
+  for (const key of ['og:image', 'og:image:url', 'og:image:secure_url', 'twitter:image']) {
+    const tag = (html.match(/<meta\b[^>]*>/gi) ?? []).find((t) => new RegExp(`(?:property|name)\\s*=\\s*["']?${key}["'\\s/>]`, 'i').test(t))
+    const raw = tag && /\bcontent\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(tag)
+    const value = raw ? (raw[1] ?? raw[2] ?? raw[3] ?? '').replace(/&amp;/g, '&').trim() : ''
+    if (!value) continue
+    try {
+      const u = new URL(value, base)
+      if (u.protocol === 'https:' && /(^|\.)ms\.computer$/i.test(u.hostname)) image = u.href
+    } catch {
+      /* not an address */
+    }
+    if (image) break
+  }
+  return { image, frames }
+}
+
+/** What each page said about itself in this run, for sites.json (pages that answered). */
+export const metaSeen = new Map<string, PageMeta>()
 
 /** One GET, timed phase by phase. Never throws. */
 export function measure(url: string, timeout = TIMEOUT): Promise<Check> {
@@ -65,12 +105,25 @@ export function measure(url: string, timeout = TIMEOUT): Promise<Check> {
         const ray = (res.headers['cf-ray'] as string | undefined) ?? ''
         const colo = /-([A-Z]{3})$/.exec(ray)?.[1] ?? null
         let bytes = 0
+        const head: Buffer[] = []
+        let headBytes = 0
         res.on('data', (chunk: Buffer) => {
           bytes += chunk.length
+          if (headBytes < HEAD_BYTES) {
+            head.push(chunk)
+            headBytes += chunk.length
+          }
           if (bytes > MAX_BYTES) res.destroy()
         })
         const end = () => {
           const up = status != null && status >= 200 && status < 400
+          if (up && !done && /html/i.test(String(res.headers['content-type'] ?? 'text/html'))) {
+            try {
+              metaSeen.set(url, pageMeta(Buffer.concat(head).toString('utf8'), res.headers, url))
+            } catch {
+              /* a page we can't read says nothing */
+            }
+          }
           finish({ ...base, up, status, total: ms(t0, performance.now()), upstream, colo, bytes, error: null })
         }
         res.on('end', end)
@@ -306,7 +359,7 @@ async function main() {
   }
   const shared = await sharedSites()
   if (shared.length) console.log(`Shared in Shipyard's showcase: ${shared.length}`)
-  const sites = mergeSites(config, topic, shared)
+  const listed = mergeSites(config, topic, shared)
 
   const env = process.env
   const run: Run = {
@@ -317,11 +370,17 @@ async function main() {
       : null,
     sha: env.GITHUB_SHA ?? null,
     control: undefined,
-    checks: await checkAll(sites),
+    checks: await checkAll(listed),
   }
+  // what each page says about itself: this run's look, else the last one known
+  const before = new Map(((await readJson<Site[]>(join(dir, 'sites.json'))) ?? []).map((s) => [s.url, s]))
+  const sites = listed.map((s): Site => {
+    const m = metaSeen.get(s.url) ?? before.get(s.url)
+    return m ? { ...s, image: m.image ?? null, frames: m.frames ?? true } : s
+  })
   const control = await check(CONTROL)
   run.control = { ok: control.up, ms: control.ttfb, error: control.up ? null : (control.error ?? `HTTP ${control.status}`) }
-  console.log(`Checked ${sites.length} sites at ${run.at}\n`)
+  console.log(`Checked ${listed.length} sites at ${run.at}\n`)
   if (!control.up) console.log(`!! The control check (${CONTROL}) failed too: ${run.control.error}. This run says nothing about the sites and is left out of every number.\n`)
   for (const c of run.checks) console.log(logLine(c))
   const data = env.GITHUB_REPOSITORY ? `https://raw.githubusercontent.com/${env.GITHUB_REPOSITORY}/data` : dir
