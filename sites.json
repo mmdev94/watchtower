@@ -182,13 +182,5 @@
   "source": "topic",
   "image": null,
   "frames": true
- },
- {
-  "url": "https://signal-run-z1024.ms.computer",
-  "name": "Signal Run",
-  "repo": null,
-  "source": "shared",
-  "image": null,
-  "frames": true
  }
 ]
