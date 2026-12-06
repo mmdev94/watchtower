@@ -23,7 +23,8 @@
   "hull-landscape-i4367": 21,
   "shipyard-h0413": 22,
   "ms-test-c6339": 23,
-  "deaddrop-t6036": 24
+  "deaddrop-t6036": 24,
+  "signal-run-z1024": 25
  },
  "state": {
   "watchtower-p1988": "up",
@@ -49,6 +50,7 @@
   "shipyard-h0413": "up",
   "ms-test-c6339": "up",
   "network": "up",
-  "deaddrop-t6036": "up"
+  "deaddrop-t6036": "up",
+  "signal-run-z1024": "up"
  }
 }
