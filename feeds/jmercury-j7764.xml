@@ -679,30 +679,16 @@
     <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
   </entry>
   <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:up:2026-12-01T04:55:17.697Z</id>
-    <title>J Mercury is back up after 1 h 43 min</title>
+    <id>tag:watchtower,2026:jmercury-j7764:up:2026-12-01T05:00:30.756Z</id>
+    <title>J Mercury is back up after 1 h 38 min</title>
     <updated>2026-12-01T06:38:39.183Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Down since 2026-12-01T04:55:17.697Z (20 failed checks).</summary>
+    <summary>Down since 2026-12-01T05:00:30.756Z (19 failed checks).</summary>
   </entry>
   <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:down:2026-12-01T04:55:17.697Z</id>
+    <id>tag:watchtower,2026:jmercury-j7764:down:2026-12-01T05:00:30.756Z</id>
     <title>J Mercury is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-01T04:55:17.697Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:up:2026-12-01T04:39:53.275Z</id>
-    <title>J Mercury is back up after 10 min</title>
-    <updated>2026-12-01T04:50:10.417Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
-    <summary>Down since 2026-12-01T04:39:53.275Z (2 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:jmercury-j7764:down:2026-12-01T04:39:53.275Z</id>
-    <title>J Mercury is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-01T04:39:53.275Z</updated>
+    <updated>2026-12-01T05:00:30.756Z</updated>
     <link href="https://watchtower-p1988.ms.computer/#/site/jmercury-j7764"/>
     <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
   </entry>
