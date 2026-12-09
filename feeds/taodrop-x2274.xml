@@ -594,18 +594,4 @@
     <link href="https://watchtower-p1988.ms.computer/#/site/taodrop-x2274"/>
     <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
   </entry>
-  <entry>
-    <id>tag:watchtower,2026:taodrop-x2274:up:2026-12-01T20:37:42.684Z</id>
-    <title>TaoDrop is back up after 10 min</title>
-    <updated>2026-12-01T20:47:53.832Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/taodrop-x2274"/>
-    <summary>Down since 2026-12-01T20:37:42.684Z (2 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:taodrop-x2274:down:2026-12-01T20:37:42.684Z</id>
-    <title>TaoDrop is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-01T20:37:42.684Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/taodrop-x2274"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
 </feed>
