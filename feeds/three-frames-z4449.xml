@@ -4,20 +4,7 @@
   <title>Watchtower: Three Frames</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/three-frames-z4449.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/site/three-frames-z4449"/>
-  <updated>2026-12-13T07:46:55.845Z</updated>
+  <updated>2026-12-19T18:03:23.078Z</updated>
   <author><name>Watchtower</name></author>
-  <entry>
-    <id>tag:watchtower,2026:three-frames-z4449:up:2026-12-12T18:46:57.095Z</id>
-    <title>Three Frames is back up after 13 h</title>
-    <updated>2026-12-13T07:46:55.845Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/three-frames-z4449"/>
-    <summary>Down since 2026-12-12T18:46:57.095Z (1 failed checks).</summary>
-  </entry>
-  <entry>
-    <id>tag:watchtower,2026:three-frames-z4449:down:2026-12-12T18:46:57.095Z</id>
-    <title>Three Frames is down: HTTP 503 (service unavailable)</title>
-    <updated>2026-12-12T18:46:57.095Z</updated>
-    <link href="https://watchtower-p1988.ms.computer/#/site/three-frames-z4449"/>
-    <summary>Watchtower’s check got HTTP 503 (service unavailable), twice, 5 seconds apart.</summary>
-  </entry>
+
 </feed>
