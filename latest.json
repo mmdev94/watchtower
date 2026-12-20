@@ -1,15 +1,15 @@
 {
  "v": 1,
- "at": "2026-12-20T01:26:03.623Z",
+ "at": "2026-12-20T01:31:16.823Z",
  "run": {
-  "id": "50564835432",
+  "id": "50565298717",
   "attempt": 1,
-  "url": "https://github.com/mmdev94/watchtower/actions/runs/50564835432"
+  "url": "https://github.com/mmdev94/watchtower/actions/runs/50565298717"
  },
  "sha": "ac869357af02ab9c5e853b9c093daadb42fcc1ce",
  "control": {
   "ok": true,
-  "ms": 28,
+  "ms": 48,
   "error": null
  },
  "checks": [
@@ -21,13 +21,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 600,
+   "total": 464,
    "error": null,
-   "ttfb": 600,
-   "dns": 244,
-   "connect": 254,
-   "tls": 264,
-   "wait": 336
+   "ttfb": 464,
+   "dns": 280,
+   "connect": 283,
+   "tls": 289,
+   "wait": 174
   },
   {
    "url": "https://the-1024-g4125.ms.computer",
@@ -37,13 +37,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 472,
+   "total": 302,
    "error": null,
-   "ttfb": 471,
-   "dns": 301,
-   "connect": 306,
-   "tls": 317,
-   "wait": 154
+   "ttfb": 300,
+   "dns": 121,
+   "connect": 124,
+   "tls": 131,
+   "wait": 169
   },
   {
    "url": "https://nexus24-a9829.ms.computer",
@@ -53,13 +53,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 497,
+   "total": 455,
    "error": null,
-   "ttfb": 494,
-   "dns": 318,
-   "connect": 324,
-   "tls": 336,
-   "wait": 158
+   "ttfb": 452,
+   "dns": 132,
+   "connect": 139,
+   "tls": 146,
+   "wait": 306
   },
   {
    "url": "https://deploy-doctor-d1556.ms.computer",
@@ -69,13 +69,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 495,
+   "total": 520,
    "error": null,
-   "ttfb": 494,
-   "dns": 310,
-   "connect": 316,
-   "tls": 330,
-   "wait": 165
+   "ttfb": 520,
+   "dns": 355,
+   "connect": 360,
+   "tls": 368,
+   "wait": 152
   },
   {
    "url": "https://taodrop-x2274.ms.computer",
@@ -85,13 +85,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 381,
+   "total": 388,
    "error": null,
-   "ttfb": 373,
-   "dns": 210,
-   "connect": 216,
-   "tls": 229,
-   "wait": 144
+   "ttfb": 382,
+   "dns": 227,
+   "connect": 229,
+   "tls": 236,
+   "wait": 146
   },
   {
    "url": "https://taoradar-c3561.ms.computer",
@@ -101,13 +101,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 487,
+   "total": 621,
    "error": null,
-   "ttfb": 448,
-   "dns": 235,
-   "connect": 241,
-   "tls": 250,
-   "wait": 199
+   "ttfb": 549,
+   "dns": 266,
+   "connect": 269,
+   "tls": 276,
+   "wait": 274
   },
   {
    "url": "https://chrono-n2732.ms.computer",
@@ -117,13 +117,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 682,
+   "total": 599,
    "error": null,
-   "ttfb": 672,
-   "dns": 489,
-   "connect": 498,
-   "tls": 509,
-   "wait": 164
+   "ttfb": 597,
+   "dns": 108,
+   "connect": 111,
+   "tls": 118,
+   "wait": 479
   },
   {
    "url": "https://calm-space-z5942.ms.computer",
@@ -133,13 +133,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 1125,
+   "total": 323,
    "error": null,
-   "ttfb": 1122,
-   "dns": 494,
-   "connect": 500,
-   "tls": 510,
-   "wait": 612
+   "ttfb": 322,
+   "dns": 56,
+   "connect": 59,
+   "tls": 66,
+   "wait": 256
   },
   {
    "url": "https://sn24-explained-x6656.ms.computer",
@@ -149,13 +149,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 288,
+   "total": 130,
    "error": null,
-   "ttfb": 284,
-   "dns": 153,
-   "connect": 161,
-   "tls": 172,
-   "wait": 112
+   "ttfb": 127,
+   "dns": 9,
+   "connect": 12,
+   "tls": 22,
+   "wait": 105
   },
   {
    "url": "https://full-rack-h1272.ms.computer",
@@ -165,13 +165,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 452,
+   "total": 593,
    "error": null,
-   "ttfb": 447,
-   "dns": 240,
-   "connect": 251,
-   "tls": 261,
-   "wait": 186
+   "ttfb": 589,
+   "dns": 260,
+   "connect": 263,
+   "tls": 270,
+   "wait": 319
   },
   {
    "url": "https://slime-atlas-f8729.ms.computer",
@@ -181,13 +181,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 247,
+   "total": 207,
    "error": null,
-   "ttfb": 214,
-   "dns": 20,
-   "connect": 26,
-   "tls": 37,
-   "wait": 177
+   "ttfb": 172,
+   "dns": 7,
+   "connect": 9,
+   "tls": 16,
+   "wait": 156
   },
   {
    "url": "https://one-line-b7794.ms.computer",
@@ -197,13 +197,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 529,
+   "total": 373,
    "error": null,
-   "ttfb": 527,
-   "dns": 314,
-   "connect": 320,
-   "tls": 331,
-   "wait": 196
+   "ttfb": 364,
+   "dns": 199,
+   "connect": 203,
+   "tls": 211,
+   "wait": 153
   },
   {
    "url": "https://web-rewind-v0341.ms.computer",
@@ -213,13 +213,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 374,
+   "total": 204,
    "error": null,
-   "ttfb": 370,
-   "dns": 252,
-   "connect": 258,
-   "tls": 269,
-   "wait": 101
+   "ttfb": 202,
+   "dns": 31,
+   "connect": 33,
+   "tls": 39,
+   "wait": 163
   },
   {
    "url": "https://imprint-r4756.ms.computer",
@@ -229,13 +229,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 245,
+   "total": 211,
    "error": null,
-   "ttfb": 245,
-   "dns": 71,
-   "connect": 77,
-   "tls": 86,
-   "wait": 158
+   "ttfb": 210,
+   "dns": 22,
+   "connect": 25,
+   "tls": 32,
+   "wait": 179
   },
   {
    "url": "https://letter-to-the-future-y2765.ms.computer",
@@ -245,13 +245,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 292,
+   "total": 411,
    "error": null,
-   "ttfb": 290,
-   "dns": 18,
-   "connect": 24,
-   "tls": 36,
-   "wait": 253
+   "ttfb": 408,
+   "dns": 203,
+   "connect": 205,
+   "tls": 220,
+   "wait": 189
   },
   {
    "url": "https://three-frames-z4449.ms.computer",
@@ -261,13 +261,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 188,
+   "total": 377,
    "error": null,
-   "ttfb": 188,
-   "dns": 22,
-   "connect": 27,
-   "tls": 37,
-   "wait": 150
+   "ttfb": 377,
+   "dns": 212,
+   "connect": 215,
+   "tls": 224,
+   "wait": 153
   },
   {
    "url": "https://taonoise-m9728.ms.computer",
@@ -277,13 +277,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 372,
+   "total": 235,
    "error": null,
-   "ttfb": 366,
-   "dns": 199,
-   "connect": 205,
-   "tls": 217,
-   "wait": 149
+   "ttfb": 231,
+   "dns": 62,
+   "connect": 66,
+   "tls": 79,
+   "wait": 152
   },
   {
    "url": "https://agentmart-e0613.ms.computer",
@@ -293,13 +293,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 300,
+   "total": 426,
    "error": null,
-   "ttfb": 294,
-   "dns": 97,
-   "connect": 104,
-   "tls": 114,
-   "wait": 179
+   "ttfb": 419,
+   "dns": 234,
+   "connect": 237,
+   "tls": 245,
+   "wait": 175
   },
   {
    "url": "https://jmercury-j7764.ms.computer",
@@ -309,13 +309,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 646,
+   "total": 271,
    "error": null,
-   "ttfb": 570,
-   "dns": 231,
-   "connect": 241,
-   "tls": 251,
-   "wait": 319
+   "ttfb": 198,
+   "dns": 7,
+   "connect": 10,
+   "tls": 19,
+   "wait": 179
   },
   {
    "url": "https://hull-landscape-i4367.ms.computer",
@@ -325,13 +325,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 258,
+   "total": 621,
    "error": null,
-   "ttfb": 222,
-   "dns": 12,
-   "connect": 24,
-   "tls": 36,
-   "wait": 186
+   "ttfb": 585,
+   "dns": 215,
+   "connect": 217,
+   "tls": 224,
+   "wait": 361
   },
   {
    "url": "https://deaddrop-t6036.ms.computer",
@@ -341,13 +341,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 110,
+   "total": 294,
    "error": null,
-   "ttfb": 109,
-   "dns": 13,
-   "connect": 19,
-   "tls": 31,
-   "wait": 78
+   "ttfb": 294,
+   "dns": 81,
+   "connect": 83,
+   "tls": 91,
+   "wait": 203
   },
   {
    "url": "https://shipyard-h0413.ms.computer",
@@ -357,13 +357,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 171,
+   "total": 180,
    "error": null,
-   "ttfb": 171,
+   "ttfb": 180,
    "dns": 1,
-   "connect": 10,
-   "tls": 23,
-   "wait": 148
+   "connect": 4,
+   "tls": 11,
+   "wait": 168
   },
   {
    "url": "https://ms-test-c6339.ms.computer",
@@ -373,13 +373,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 413,
+   "total": 508,
    "error": null,
-   "ttfb": 413,
-   "dns": 218,
-   "connect": 224,
-   "tls": 235,
-   "wait": 178
+   "ttfb": 508,
+   "dns": 319,
+   "connect": 322,
+   "tls": 329,
+   "wait": 179
   },
   {
    "url": "https://signal-run-z1024.ms.computer",
@@ -389,13 +389,13 @@
    "tries": 1,
    "up": true,
    "status": 200,
-   "total": 262,
+   "total": 166,
    "error": null,
-   "ttfb": 261,
-   "dns": 95,
-   "connect": 101,
-   "tls": 113,
-   "wait": 148
+   "ttfb": 165,
+   "dns": 8,
+   "connect": 11,
+   "tls": 20,
+   "wait": 145
   }
  ]
 }
