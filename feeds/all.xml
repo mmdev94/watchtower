@@ -4,8 +4,15 @@
   <title>Watchtower: ms.computer outages and downtime</title>
   <link rel="self" href="https://raw.githubusercontent.com/mmdev94/watchtower/data/feeds/all.xml"/>
   <link rel="alternate" href="https://watchtower-p1988.ms.computer/#/"/>
-  <updated>2026-12-31T02:43:35.601Z</updated>
+  <updated>2026-12-31T03:04:43.245Z</updated>
   <author><name>Watchtower</name></author>
+  <entry>
+    <id>tag:watchtower,2026:hull-landscape-i4367:down:2026-12-31T03:04:43.245Z</id>
+    <title>Hull Custom Landscape is down: No answer within 15 s</title>
+    <updated>2026-12-31T03:04:43.245Z</updated>
+    <link href="https://watchtower-p1988.ms.computer/#/site/hull-landscape-i4367"/>
+    <summary>Watchtower’s check got No answer within 15 s, twice, 5 seconds apart.</summary>
+  </entry>
   <entry>
     <id>tag:watchtower,2026:hull-landscape-i4367:up:2026-12-31T02:38:26.027Z</id>
     <title>Hull Custom Landscape is back up after 5 min</title>
